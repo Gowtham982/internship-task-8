@@ -1,0 +1,4 @@
+1. West region generated the highest sales overall, dominating Q3 with a 20% lead over other regions.
+2. Technology accounted for the largest share of sales, with a notable peak in November.
+3. Sales showed an upward trend from July to December, with the strongest month being November.
+4. Office Supplies category showed consistent performance across all months but with lower margins compared to Technology.
